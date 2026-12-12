@@ -14,15 +14,15 @@ x install jqp
 
 ## Code insight
 
-Total: **2,611** lines of code across **31** files in the top 5 languages.
+Total: **2,883** lines of code across **34** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 1,997 | 77 | 313 | 26 |
-| Json | 552 | 0 | 0 | 1 |
+| Go | 2,258 | 102 | 350 | 29 |
+| Json | 563 | 0 | 0 | 1 |
 | Yaml | 58 | 0 | 11 | 1 |
 | Toml | 4 | 0 | 1 | 1 |
-| Markdown | 0 | 164 | 60 | 2 |
+| Markdown | 0 | 173 | 67 | 2 |
 
 ## Source
 
@@ -31,56 +31,42 @@ Total: **2,611** lines of code across **31** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.8.0` (2025-09-28)
-- **Last commit**: 2025-09-28
+- **Latest**: `v0.9.0` (2026-12-12)
+- **Last commit**: 2026-12-12
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 2,850 · **Forks**: 57 · **Open issues**: 34 · **Contributors**: 14
+- **Stars**: 2,849 · **Forks**: 58 · **Open issues**: 34 · **Contributors**: 16
 
 ## Totals (cumulative)
 
-- **Releases**: 8 · **Merged PRs**: 85 · **Open PRs**: 10 · **Closed issues**: 19 · **Open issues**: 15 · **Commits**: 90
+- **Releases**: 9 · **Merged PRs**: 91 · **Open PRs**: 1 · **Closed issues**: 22 · **Open issues**: 12 · **Commits**: 96
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-12 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-12 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last180d | 2026-06-14 | 0 | 0 | 2 | 0 | 0 | 0 |
-| 360d | 2025-12-16 | 0 | 0 | 5 | 1 | 0 | 0 |
-| last720d | 2024-12-21 | 1 | 16 | 10 | 3 | 8 | 22 |
+| 30d | 2026-11-12 | 1 | 5 | 0 | 0 | 0 | 6 |
+| last60d | 2026-10-13 | 1 | 5 | 0 | 0 | 0 | 6 |
+| 90d | 2026-09-13 | 1 | 5 | 0 | 0 | 0 | 6 |
+| last180d | 2026-06-15 | 1 | 6 | 0 | 0 | 0 | 6 |
+| 360d | 2025-12-17 | 1 | 6 | 0 | 1 | 0 | 6 |
+| last720d | 2024-12-22 | 2 | 22 | 1 | 6 | 5 | 28 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/noahgorstein/jqp/releases/download/v0.8.0/checksums.txt) | 721 B | `other` |
-| [jqp_Darwin_arm64.tar.gz](https://github.com/noahgorstein/jqp/releases/download/v0.8.0/jqp_Darwin_arm64.tar.gz) | 3.7 MiB | `native/darwin/arm64` |
-| [jqp_Darwin_x86_64.tar.gz](https://github.com/noahgorstein/jqp/releases/download/v0.8.0/jqp_Darwin_x86_64.tar.gz) | 3.9 MiB | `native/darwin/x64` |
-| [jqp_Linux_arm64.tar.gz](https://github.com/noahgorstein/jqp/releases/download/v0.8.0/jqp_Linux_arm64.tar.gz) | 3.6 MiB | `native/linux/arm64` |
-| [jqp_Linux_i386.tar.gz](https://github.com/noahgorstein/jqp/releases/download/v0.8.0/jqp_Linux_i386.tar.gz) | 3.6 MiB | `native/linux/x86` |
-| [jqp_Linux_x86_64.tar.gz](https://github.com/noahgorstein/jqp/releases/download/v0.8.0/jqp_Linux_x86_64.tar.gz) | 3.8 MiB | `native/linux/x64` |
-| [jqp_Windows_arm64.tar.gz](https://github.com/noahgorstein/jqp/releases/download/v0.8.0/jqp_Windows_arm64.tar.gz) | 3.6 MiB | `native/win/arm64` |
-| [jqp_Windows_i386.tar.gz](https://github.com/noahgorstein/jqp/releases/download/v0.8.0/jqp_Windows_i386.tar.gz) | 3.8 MiB | `native/win/x64` |
-| [jqp_Windows_x86_64.tar.gz](https://github.com/noahgorstein/jqp/releases/download/v0.8.0/jqp_Windows_x86_64.tar.gz) | 3.9 MiB | `native/win/x64` |
-
-## Distribution status
-
-Reported by **34** distros on [repology.org](https://repology.org/project/jqp). **11** are ✅ on the latest upstream release, **23** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.7.0` | ⚠️ outdated |
-| Debian 14 | `0.7.0` | ⚠️ outdated |
-| Debian 13 | `0.7.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.7.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.5.0` | ⚠️ outdated |
-| Homebrew | `0.8.0` | ✅ latest |
-| Nix unstable | `0.8.0` | ✅ latest |
+| [checksums.txt](https://github.com/noahgorstein/jqp/releases/download/v0.9.0/checksums.txt) | 721 B | `other` |
+| [jqp_Darwin_arm64.tar.gz](https://github.com/noahgorstein/jqp/releases/download/v0.9.0/jqp_Darwin_arm64.tar.gz) | 4.5 MiB | `native/darwin/arm64` |
+| [jqp_Darwin_x86_64.tar.gz](https://github.com/noahgorstein/jqp/releases/download/v0.9.0/jqp_Darwin_x86_64.tar.gz) | 4.8 MiB | `native/darwin/x64` |
+| [jqp_Linux_arm64.tar.gz](https://github.com/noahgorstein/jqp/releases/download/v0.9.0/jqp_Linux_arm64.tar.gz) | 4.3 MiB | `native/linux/arm64` |
+| [jqp_Linux_i386.tar.gz](https://github.com/noahgorstein/jqp/releases/download/v0.9.0/jqp_Linux_i386.tar.gz) | 4.6 MiB | `native/linux/x86` |
+| [jqp_Linux_x86_64.tar.gz](https://github.com/noahgorstein/jqp/releases/download/v0.9.0/jqp_Linux_x86_64.tar.gz) | 4.8 MiB | `native/linux/x64` |
+| [jqp_Windows_arm64.tar.gz](https://github.com/noahgorstein/jqp/releases/download/v0.9.0/jqp_Windows_arm64.tar.gz) | 4.4 MiB | `native/win/arm64` |
+| [jqp_Windows_i386.tar.gz](https://github.com/noahgorstein/jqp/releases/download/v0.9.0/jqp_Windows_i386.tar.gz) | 4.8 MiB | `native/win/x64` |
+| [jqp_Windows_x86_64.tar.gz](https://github.com/noahgorstein/jqp/releases/download/v0.9.0/jqp_Windows_x86_64.tar.gz) | 4.9 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -91,4 +77,4 @@ Install metadata for jqp lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:24:39Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:21:03Z._
