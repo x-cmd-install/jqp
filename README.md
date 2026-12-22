@@ -14,15 +14,15 @@ x install jqp
 
 ## Code insight
 
-Total: **6,643** lines of code across **54** files in the top 5 languages.
+Total: **6,905** lines of code across **56** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 5,775 | 567 | 680 | 49 |
-| Json | 806 | 0 | 0 | 1 |
+| Go | 6,024 | 595 | 712 | 51 |
+| Json | 819 | 0 | 0 | 1 |
 | Yaml | 58 | 0 | 11 | 1 |
 | Toml | 4 | 0 | 1 | 1 |
-| Markdown | 0 | 241 | 95 | 2 |
+| Markdown | 0 | 246 | 97 | 2 |
 
 ## Source
 
@@ -32,7 +32,7 @@ Total: **6,643** lines of code across **54** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.9.0` (2026-12-12)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-22
 - **Assets in release**: 9
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **6,643** lines of code across **54** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 9 · **Merged PRs**: 111 · **Open PRs**: 4 · **Closed issues**: 30 · **Open issues**: 4 · **Commits**: 116
+- **Releases**: 9 · **Merged PRs**: 112 · **Open PRs**: 5 · **Closed issues**: 31 · **Open issues**: 3 · **Commits**: 117
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 24 | 3 | 0 | 0 | 26 |
-| last60d | 2026-10-22 | 1 | 25 | 3 | 0 | 0 | 26 |
-| 90d | 2026-09-22 | 1 | 25 | 3 | 0 | 0 | 26 |
-| last180d | 2026-06-24 | 1 | 26 | 3 | 0 | 0 | 26 |
-| 360d | 2025-12-26 | 1 | 26 | 3 | 1 | 0 | 26 |
-| last720d | 2024-12-31 | 2 | 42 | 4 | 10 | 1 | 48 |
+| 30d | 2026-11-22 | 1 | 25 | 4 | 0 | 0 | 27 |
+| last60d | 2026-10-23 | 1 | 26 | 4 | 0 | 0 | 27 |
+| 90d | 2026-09-23 | 1 | 26 | 4 | 0 | 0 | 27 |
+| last180d | 2026-06-25 | 1 | 27 | 4 | 0 | 0 | 27 |
+| 360d | 2025-12-27 | 1 | 27 | 4 | 1 | 0 | 27 |
+| last720d | 2025-01-01 | 2 | 43 | 5 | 10 | 1 | 49 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for jqp lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:10:22Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:37:31Z._
