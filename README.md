@@ -37,22 +37,22 @@ Total: **6,905** lines of code across **56** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,854 · **Forks**: 58 · **Open issues**: 34 · **Contributors**: 16
+- **Stars**: 2,854 · **Forks**: 59 · **Open issues**: 34 · **Contributors**: 16
 
 ## Totals (cumulative)
 
-- **Releases**: 9 · **Merged PRs**: 112 · **Open PRs**: 5 · **Closed issues**: 31 · **Open issues**: 3 · **Commits**: 117
+- **Releases**: 9 · **Merged PRs**: 113 · **Open PRs**: 5 · **Closed issues**: 31 · **Open issues**: 3 · **Commits**: 118
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 25 | 4 | 0 | 0 | 27 |
-| last60d | 2026-10-23 | 1 | 26 | 4 | 0 | 0 | 27 |
-| 90d | 2026-09-23 | 1 | 26 | 4 | 0 | 0 | 27 |
-| last180d | 2026-06-25 | 1 | 27 | 4 | 0 | 0 | 27 |
-| 360d | 2025-12-27 | 1 | 27 | 4 | 1 | 0 | 27 |
-| last720d | 2025-01-01 | 2 | 43 | 5 | 10 | 1 | 49 |
+| 30d | 2026-11-23 | 1 | 26 | 4 | 0 | 0 | 28 |
+| last60d | 2026-10-24 | 1 | 27 | 4 | 0 | 0 | 28 |
+| 90d | 2026-09-24 | 1 | 27 | 4 | 0 | 0 | 28 |
+| last180d | 2026-06-26 | 1 | 28 | 4 | 0 | 0 | 28 |
+| 360d | 2025-12-28 | 1 | 28 | 4 | 1 | 0 | 28 |
+| last720d | 2025-01-02 | 2 | 44 | 5 | 10 | 1 | 50 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for jqp lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:37:31Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:24:27Z._
