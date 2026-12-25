@@ -1,9 +1,21 @@
+- repo: vaur
+  srcname: jqp-bin
+  binname: jqp-bin
+  visiblename: jqp-bin
+  version: 0.8.0
+  origversion: 0.8.0-1
+  status: outdated
+  summary: A TUI playground to experiment with jq
+  maintainers:
+    - pzarycki@aur
+  licenses:
+    - MIT
 - repo: aur
   srcname: jqp
   binname: jqp
   visiblename: jqp
-  version: 0.8.0
-  origversion: 0.8.0-1
+  version: 0.9.0
+  origversion: 0.9.0-1
   status: newest
   summary: A TUI playground to experiment with jq
   maintainers:
@@ -16,7 +28,7 @@
   visiblename: jqp-bin
   version: 0.8.0
   origversion: 0.8.0-1
-  status: newest
+  status: outdated
   summary: A TUI playground to experiment with jq
   maintainers:
     - pzarycki@aur
@@ -25,7 +37,7 @@
 - repo: chocolatey
   binname: jqp
   visiblename: jqp
-  version: 0.8.0
+  version: 0.9.0
   origversion: null
   status: newest
   summary: A TUI playground to experiment with jq
@@ -117,8 +129,8 @@
   srcname: textproc/jqp
   binname: jqp
   visiblename: textproc/jqp
-  version: 0.8.0
-  origversion: 0.8.0_16
+  version: 0.9.0
+  origversion: null
   status: newest
   summary: TUI playground to experiment with jq
   maintainers:
@@ -128,7 +140,7 @@
 - repo: homebrew
   srcname: jqp
   visiblename: jqp
-  version: 0.8.0
+  version: 0.9.0
   origversion: null
   status: newest
   summary: TUI playground to experiment and play with jq
@@ -150,7 +162,7 @@
   srcname: textproc/jqp
   binname: jqp
   visiblename: jqp
-  version: 0.8.0
+  version: 0.9.0
   origversion: null
   status: newest
   summary: A TUI playground to experiment with jq
@@ -198,10 +210,22 @@
   visiblename: jqp
   version: 0.8.0
   origversion: null
-  status: newest
+  status: outdated
   summary: TUI playground to experiment with jq
   maintainers:
     - 7rat13@gmail.com
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: jqp
+  binname: jqp
+  visiblename: jqp
+  version: 0.9.0
+  origversion: 0.9.0-1
+  status: newest
+  summary: A TUI playground to experiment with jq
+  maintainers:
+    - zephyrdrh@aur
   licenses:
     - MIT
 - repo: nix_stable_26_05
@@ -209,7 +233,7 @@
   visiblename: jqp
   version: 0.8.0
   origversion: null
-  status: newest
+  status: outdated
   summary: TUI playground to experiment with jq
   maintainers:
     - fallback-mnt-nix@repology
@@ -220,7 +244,7 @@
   visiblename: jqp
   version: 0.8.0
   origversion: null
-  status: newest
+  status: outdated
   summary: TUI playground to experiment with jq
   maintainers:
     - fallback-mnt-nix@repology
@@ -231,14 +255,14 @@
   visiblename: jqp
   version: 0.8.0
   origversion: null
-  status: newest
+  status: outdated
   summary: TUI playground to experiment with jq
   maintainers:
     - fallback-mnt-nix@repology
   licenses:
     - MIT
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: jqp
   binnames:
     - jqp
@@ -252,7 +276,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: jqp
   binnames:
     - jqp
@@ -325,7 +349,7 @@
   subrepo: extras
   binname: jqp
   visiblename: jqp
-  version: 0.8.0
+  version: 0.9.0
   origversion: null
   status: newest
   licenses:
