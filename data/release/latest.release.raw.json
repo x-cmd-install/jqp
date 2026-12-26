@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 721,
       "digest": "sha256:af0da31e38a1518da64e170e456292bda9585a3cf75a51565723b481396fb2e9",
-      "download_count": 149,
+      "download_count": 150,
       "created_at": "2026-12-12T04:04:19Z",
       "updated_at": "2026-12-12T04:04:20Z",
       "browser_download_url": "https://github.com/noahgorstein/jqp/releases/download/v0.9.0/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 4727270,
       "digest": "sha256:8e7f554ad2596eaa1d7cdc560e2880e14935ec22bb55babdd6fc12659afb4dc3",
-      "download_count": 142,
+      "download_count": 152,
       "created_at": "2026-12-12T04:04:17Z",
       "updated_at": "2026-12-12T04:04:18Z",
       "browser_download_url": "https://github.com/noahgorstein/jqp/releases/download/v0.9.0/jqp_Darwin_arm64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 5071912,
       "digest": "sha256:a48d7b125a3f7fa6548bf8b1699b41be1f74a13c48d8ada31ebef994eea3fc5f",
-      "download_count": 64,
+      "download_count": 67,
       "created_at": "2026-12-12T04:04:17Z",
       "updated_at": "2026-12-12T04:04:18Z",
       "browser_download_url": "https://github.com/noahgorstein/jqp/releases/download/v0.9.0/jqp_Darwin_x86_64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 4561091,
       "digest": "sha256:521e38e32f367dec297907e710cab501c5743cb867a4a7565c75345a99266cb6",
-      "download_count": 78,
+      "download_count": 82,
       "created_at": "2026-12-12T04:04:17Z",
       "updated_at": "2026-12-12T04:04:18Z",
       "browser_download_url": "https://github.com/noahgorstein/jqp/releases/download/v0.9.0/jqp_Linux_arm64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 4840156,
       "digest": "sha256:24bf8d1c2c0696f8d69ffe9412b06e591ed22a5018151ab79b583d73a8da123a",
-      "download_count": 39,
+      "download_count": 41,
       "created_at": "2026-12-12T04:04:18Z",
       "updated_at": "2026-12-12T04:04:19Z",
       "browser_download_url": "https://github.com/noahgorstein/jqp/releases/download/v0.9.0/jqp_Linux_i386.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 5007996,
       "digest": "sha256:6ce0b02ed9e885b418c153bb53a2ca7c080872374f31100f71198d1d8caa0e2c",
-      "download_count": 581,
+      "download_count": 612,
       "created_at": "2026-12-12T04:04:18Z",
       "updated_at": "2026-12-12T04:04:19Z",
       "browser_download_url": "https://github.com/noahgorstein/jqp/releases/download/v0.9.0/jqp_Linux_x86_64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 4646700,
       "digest": "sha256:db325a718d9c584bca02bf751e81ddf587f1295d072ca99c5ded4969471850c0",
-      "download_count": 126,
+      "download_count": 140,
       "created_at": "2026-12-12T04:04:18Z",
       "updated_at": "2026-12-12T04:04:19Z",
       "browser_download_url": "https://github.com/noahgorstein/jqp/releases/download/v0.9.0/jqp_Windows_arm64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 5058951,
       "digest": "sha256:3de86bea7e614956294ac2e3e8a958d296ab2d0e3f14b30cef6e340717ab1547",
-      "download_count": 37,
+      "download_count": 38,
       "created_at": "2026-12-12T04:04:17Z",
       "updated_at": "2026-12-12T04:04:18Z",
       "browser_download_url": "https://github.com/noahgorstein/jqp/releases/download/v0.9.0/jqp_Windows_i386.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 5150679,
       "digest": "sha256:926a509b9fb5fd8d5876a1db42a79baf46de2e14948bc2b19e3d1069fdd42476",
-      "download_count": 268,
+      "download_count": 280,
       "created_at": "2026-12-12T04:04:18Z",
       "updated_at": "2026-12-12T04:04:19Z",
       "browser_download_url": "https://github.com/noahgorstein/jqp/releases/download/v0.9.0/jqp_Windows_x86_64.tar.gz"
